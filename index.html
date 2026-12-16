@@ -1769,7 +1769,7 @@ body.player-is-full #toastContainer{top:max(16px,env(safe-area-inset-top));botto
 </script>
 
 <script>
-if ('serviceWorker' in navigator) {
+if (location.protocol !== 'file:' && 'serviceWorker' in navigator) {
     window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
     });
